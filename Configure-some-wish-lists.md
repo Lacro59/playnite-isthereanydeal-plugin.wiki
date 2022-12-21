@@ -14,3 +14,8 @@ Some wish lists must have public access to work properly with the extension.
 4. "Save" the modification.
 5. Click on "Share" button to get your public link wish list.
 6. Paste this link in extension settings.
+
+## Ubisoft Connect
+1. Go to your [wish list](https://store.ubi.com/wishlist).
+2. Click on "Share wishlist".
+3. Paste this link in extension settings.
